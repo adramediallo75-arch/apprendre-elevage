@@ -1,115 +1,21 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Formation Gratuite - Apprendre Élevage</title><style>body{font-family:Arial;margin:0;background:#e8f5e9;line-height:1.7}header{background:#2e7d32;color:#fff;padding:25px;text-align:center}.c{max-width:850px;margin:auto;padding:15px}.card{background:#fff;padding:20px;border-radius:12px;margin:15px 0}h2{color:#2e7d32}button{background:#2e7d32;color:#fff;border:0;padding:14px;border-radius:8px;width:100%;font-weight:bold;margin-top:10px}li{margin:6px 0}a{display:block;background:#ff9800;color:#fff;padding:14px;border-radius:10px;text-decoration:none;font-weight:bold;text-align:center;margin-top:10px}.q{margin:15px 0;padding:15px;background:#f1f8e9;border-radius:10px}.q button{background:#fff;color:#333;border:2px solid #2e7d32;margin:5px 0}</style></head><body>
-<header><h1>🟢 Formation Gratuite</h1><p>Apprendre Élevage Diallo - Pour bien débuter</p></header><div class="c">
-Choisis UN seul élevage au début. Ne fais pas tout en même temps.
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Formation Gratuite</title><style>body{font-family:Arial;margin:0;background:#fff8e1}header{background:#4CAF50;color:#fff;padding:20px;text-align:center}.c{max-width:600px;margin:auto;padding:15px}.menu button{background:#fff;border:2px solid #4CAF50;padding:12px;border-radius:10px;width:100%;margin:5px 0;font-weight:bold}.card{background:#fff;padding:18px;border-radius:12px;line-height:1.7;display:none}.card.active{display:block}.quiz{background:#e8f5e9;padding:15px;border-radius:12px;margin-top:15px}.btn{background:#ff9800;color:#fff;border:0;padding:13px;border-radius:8px;width:100%;font-weight:bold;margin-top:10px}.back{background:#333}</style></head><body>
+<header><h1>📘 Formation Gratuite</h1><p>Apprendre Élevage Diallo - 5 Chapitres + 15 Quiz</p></header><div class="c">
+<div class="menu"><button onclick="show(1)">📘 Chapitre 1 - Choisir Son Élevage</button><button onclick="show(2)">🏠 Chapitre 2 - Installer Son Poulailler</button><button onclick="show(3)">🐣 Chapitre 3 - Acheter Ses Poussins</button><button onclick="show(4)">🍲 Chapitre 4 - Nourrir Ses Poulets</button><button onclick="show(5)">💉 Chapitre 5 - Vacciner Ses Poulets</button></div>
 
-🐣 Poulet de chair : prêt en 45 jours. C'est le plus rapide pour gagner. Tu achètes les poussins, tu nourris bien, tu vends à 45 jours.
+<div id="c1" class="card active"><h2>📘 Chapitre 1 - Choisir Son Élevage</h2><p>Choisis <b>UN seul élevage</b> au début.</p><p><b>🐣 Poulet de chair :</b> prêt en 45 jours. Le plus rapide pour gagner.</p><p><b>🥚 Pondeuse :</b> 1 œuf par jour pendant 1 an et demi. Attends 5 mois avant les premiers œufs.</p><p><b>🦃 Pintade :</b> très résistante, bien pour débuter avec peu d'argent.</p><p><b>🦃 Dinde :</b> très rentable pour les fêtes. Élève 6 mois avant la fête.</p><p><b>🦆 Oie / Canard :</b> besoin de grand espace et d'eau. Pas pour débuter en ville.</p><p><b>✅ Conseil :</b> Commence avec 20 à 50 poulets, pas 500.</p>
+<div class="quiz"><h3>📝 Quiz 1 - 3 questions</h3><p>1. Pour débuter, combien ?<br><label><input type="radio" name="q1"> 500</label><br><label><input type="radio" name="q1" id="b1"> 20 à 50</label></p><p>2. Chair prêt en ?<br><label><input type="radio" name="q2"> 1 an</label><br><label><input type="radio" name="q2" id="b2"> 45 jours</label></p><p>3. Pondeuse pond ?<br><label><input type="radio" name="q3" id="b3"> 1 œuf par jour</label><br><label><input type="radio" name="q3"> 1 œuf par mois</label></p><button class="btn" onclick="if(b1.checked&&b2.checked&&b3.checked)alert('🎉 Bravo 3/3 !');else alert('Essaie encore 💪')">Vérifier</button></div><button class="btn" onclick="show(2)">Suivant → Chapitre 2</button></div>
 
-🥚 Pondeuse : elle pond 1 œuf chaque jour pendant 1 an et demi. C'est un revenu chaque jour, mais il faut attendre 5 mois avant les premiers œufs.
+<div id="c2" class="card"><h2>🏠 Chapitre 2 - Poulailler</h2><p><b>📍 Emplacement :</b> Endroit sec, pas inondé en hivernage. Toit incliné.</p><p><b>📐 Taille :</b> Pour 50 poulets, 5m x 3m = 15m². Ne serre pas.</p><p><b>🌬️ Air :</b> 2 fenêtres, grillage fin contre rats et serpents.</p><p><b>💡 Lumière :</b> Ampoule 60W à 50cm du sol, les 15 premiers jours.</p><p><b>🛏️ Sol :</b> Litière 5cm, change toutes les 2 semaines.</p><p><b>✅ Budget :</b> 30.000 à 50.000 F avec matériel local. 2 mangeoires, 2 abreuvoirs.</p>
+<div class="quiz"><h3>📝 Quiz 2</h3><p>1. Pour 50 poulets ?<br><label><input type="radio" name="q4"> 2m²</label><br><label><input type="radio" name="q4" id="b4"> 15m²</label></p><p>2. Litière ?<br><label><input type="radio" name="q5"> 6 mois</label><br><label><input type="radio" name="q5" id="b5"> Toutes les 2 semaines</label></p><p>3. Lumière nuit ?<br><label><input type="radio" name="q6" id="b6"> Oui, 15 premiers jours</label><br><label><input type="radio" name="q6"> Non</label></p><button class="btn" onclick="if(b4.checked&&b5.checked&&b6.checked)alert('🎉 Bravo 3/3 !');else alert('Essaie encore 💪')">Vérifier</button></div><button class="btn" onclick="show(3)">Suivant → Chapitre 3</button></div>
 
-🦃 Pintade : très résistante aux maladies, elle se débrouille dehors. Bien pour débuter si tu n'as pas beaucoup d'argent.
+<div id="c3" class="card"><h2>🐣 Chapitre 3 - Premiers Poussins</h2><p><b>🏥 Où acheter ?</b> Chez un couvoir sérieux, SEDIMA, AVITEC. Demande carnet de vaccination.</p><p><b>👀 Choisir :</b> Vif, bouge, yeux brillants, ventre sec. Pas celui qui dort seul.</p><p><b>🚚 Transport :</b> Matin ou soir, jamais à midi. 25 par carton troué. Arrivé, eau sucrée : 1 cuillère sucre dans 1 litre d'eau.</p><p><b>🌡️ Chauffage :</b> 32°C les 7 premiers jours. Collés = froid, loin = chaud.</p><p><b>💰 Prix :</b> Chair 600-900 F, Pondeuse 1200-1800 F, Local 500-800 F.</p><p><b>✅ Conseil :</b> Achète 10% en plus. Pour 50, achète 55.</p>
+<div class="quiz"><h3>📝 Quiz 3</h3><p>1. Où acheter ?<br><label><input type="radio" name="q7"> Au marché</label><br><label><input type="radio" name="q7" id="b7"> Couvoir sérieux</label></p><p>2. Arrivé, on donne ?<br><label><input type="radio" name="q8" id="b8"> Eau sucrée</label><br><label><input type="radio" name="q8"> Eau chaude</label></p><p>3. Pour 50, on achète ?<br><label><input type="radio" name="q9"> 50</label><br><label><input type="radio" name="q9" id="b9"> 55</label></p><button class="btn" onclick="if(b7.checked&&b8.checked&&b9.checked)alert('🎉 Bravo 3/3 !');else alert('Essaie encore 💪')">Vérifier</button></div><button class="btn" onclick="show(4)">Suivant → Chapitre 4</button></div>
 
-🦃 Dinde : très rentable pour les fêtes. Tu l'élèves 6 mois avant la fête et tu la vends cher.
+<div id="c4" class="card"><h2>🍲 Chapitre 4 - Nourrir</h2><p><b>🐣 0-21 jours :</b> Démarrage, à volonté, 20g puis 50g/jour.</p><p><b>🐔 22-35 jours :</b> Croissance, 100g/jour, 2 fois : 7h et 16h.</p><p><b>🐓 36-45 jours :</b> Finition, 150g à 180g/jour, c'est là qu'il prend du poids.</p><p><b>💧 Eau :</b> 2 fois plus d'eau que de nourriture. Change 2 fois par jour. 1 cuillère vinaigre dans 5L, 1 fois par semaine.</p><p><b>🚫 Jamais :</b> Riz cru en grande quantité, nourriture pourrie, pain moisi.</p><p><b>✅ Secret :</b> 50 poulets = 4 sacs de 50kg en 45 jours. L'aliment = 70% de ton argent.</p>
+<div class="quiz"><h3>📝 Quiz 4</h3><p>1. Aliment = ?<br><label><input type="radio" name="q10"> 10%</label><br><label><input type="radio" name="q10" id="b10"> 70%</label></p><p>2. Poulet boit ?<br><label><input type="radio" name="q11" id="b11"> 2 fois plus d'eau</label><br><label><input type="radio" name="q11"> Moins d'eau</label></p><p>3. Eau ?<br><label><input type="radio" name="q12"> 1 fois/semaine</label><br><label><input type="radio" name="q12" id="b12"> 2 fois/jour</label></p><button class="btn" onclick="if(b10.checked&&b11.checked&&b12.checked)alert('🎉 Bravo 3/3 !');else alert('Essaie encore 💪')">Vérifier</button></div><button class="btn" onclick="show(5)">Suivant → Chapitre 5</button></div>
 
-🦆 Oie / Canard : besoin de grand espace et d'eau. Ne commence pas par ça si tu es en ville.
+<div id="c5" class="card"><h2>💉 Chapitre 5 - Vacciner</h2><p><b>📅 Chair :</b><br>Jour 7 : Newcastle - 1 goutte dans l'œil<br>Jour 14 : Gumboro - dans l'eau<br>Jour 21 : Rappel Newcastle</p><p><b>💉 Comment :</b> Enlève l'eau 1h avant. Mets vaccin dans eau propre, sans javel. Laisse boire 1h.</p><p><b>😷 Maladie :</b> Ne mange pas, dort, tête baissée, diarrhée verte/blanche, toux. Isole-le tout de suite.</p><p><b>🧹 Propreté :</b> Nettoie abreuvoirs chaque jour. Désinfecte avant chaque nouvelle bande.</p><p><b>✅ Règle d'or :</b> Mieux vaut 5000 F de vaccins que perdre 50 poulets à 3000 F.</p>
+<div class="quiz"><h3>📝 Quiz 5</h3><p>1. Newcastle Jour ?<br><label><input type="radio" name="q13" id="b13"> Jour 7</label><br><label><input type="radio" name="q13"> Jour 60</label></p><p>2. Poulet malade ?<br><label><input type="radio" name="q14"> Laisser avec autres</label><br><label><input type="radio" name="q14" id="b14"> Isoler tout de suite</label></p><p>3. Abreuvoirs ?<br><label><input type="radio" name="q15" id="b15"> Chaque jour</label><br><label><input type="radio" name="q15"> Jamais</label></p><button class="btn" onclick="if(b13.checked&&b14.checked&&b15.checked)alert('🎉 Bravo ! Tu as terminé la formation gratuite !');else alert('Essaie encore 💪')">Vérifier</button></div><button class="btn" onclick="show(1)">↺ Recommencer</button></div>
 
-✅ Conseil : Commence avec 20 à 50 poulets, pas 500. Apprends d'abord, après tu augmentes. 20 poulets, tu peux les gérer seul, même sans employé.
-Ton poulailler décide si tu réussis ou tu échoues. Un bon poulailler = poulets en bonne santé.
-
-📍 Emplacement : Endroit sec, pas inondé en hivernage. Jamais dans un bas-fond. Le toit doit être un peu incliné pour que l'eau coule.
-
-📐 Taille : Pour 50 poulets, il faut 5m x 3m = 15m². Ne serre pas tes poulets. Si c'est trop serré, ils tombent malades et ne grandissent pas.
-
-🌬️ Air : Il faut 2 fenêtres, une de chaque côté, pour que l'air circule. Mais pas de vent direct sur les poussins. Mets un grillage fin pour que les rats et les serpents n'entrent pas.
-
-💡 Lumière : Les poussins ont besoin de lumière la nuit les 15 premiers jours. Mets une ampoule de 60W à 50cm du sol. Ça les réchauffe et ils mangent la nuit.
-
-🛏️ Sol : Mets de la litière : copeaux de bois, paille ou balle de riz, 5cm d'épaisseur. Change la litière toutes les 2 semaines. Si ça sent mauvais, c'est que c'est trop humide, change vite.
-
-✅ Matériel pour 50 poulets : 2 mangeoires, 2 abreuvoirs, 1 ampoule, 1 thermomètre. Budget poulailler simple : 30.000 à 50.000 F CFA avec du matériel local.
-Ne prends jamais les poussins au marché, tu ne connais pas leur âge ni leur vaccin.
-
-🏥 Où acheter ? Chez un couvoir sérieux, SEDIMA, AVITEC, ou un vendeur connu à Dakar. Demande toujours le carnet de vaccination.
-
-👀 Comment choisir ? Poussin vif, qui bouge, qui crie, yeux brillants, ventre sec, pas collé. Ne prends pas un poussin qui dort tout seul dans un coin, il est malade.
-
-🚚 Transport : Transporte le matin ou le soir, jamais à midi quand il fait chaud. Mets-les dans un carton troué, 25 poussins par carton maximum. Arrivé à la maison, donne-leur tout de suite de l'eau sucrée : 1 cuillère de sucre dans 1 litre d'eau.
-
-🌡️ Chauffage : Les 7 premiers jours, il faut 32°C sous l'ampoule. Si les poussins sont collés sous l'ampoule, ils ont froid. Si ils sont loin, ils ont chaud. Si ils sont partout, c'est parfait.
-
-💰 Prix : Poussin chair : 600 à 900 F. Poussin pondeuse : 1200 à 1800 F. Poussin local : 500 à 800 F. Ne cherche pas le moins cher, cherche le plus sain.
-
-✅ Conseil : Achète 10% en plus. Si tu veux 50 poulets, achète 55. Il y a toujours 2-3 qui meurent au début, c'est normal.
-L'alimentation, c'est 70% de ton argent. Si tu te trompes, tu perds tout.
-
-🐣 0 à 21 jours - Démarrage : Donne l'aliment Démarrage. Le poussin mange 20g par jour au début, puis 50g. Toujours à volonté, le mangeoire ne doit jamais être vide.
-
-🐔 22 à 35 jours - Croissance : Passe à l'aliment Croissance. Le poulet mange 100g par jour. Donne 2 fois par jour : matin 7h et après-midi 16h.
-
-🐓 36 à 45 jours - Finition : Donne l'aliment Finition. Le poulet mange 150g à 180g par jour. C'est là qu'il prend du poids vite.
-
-💧 Eau : L'eau est plus importante que la nourriture. Un poulet boit 2 fois plus d'eau que de nourriture. Change l'eau 2 fois par jour. En saison chaude, mets de l'eau fraîche, jamais chaude. Ajoute 1 cuillère de vinaigre dans 5 litres d'eau 1 fois par semaine, ça nettoie le ventre.
-
-🚫 Ne donne jamais : Riz cru en grande quantité, nourriture pourrie, pain moisi, restes de sauce pimentée. Ça tue les poulets.
-
-✅ Secret pour gagner : 50 poulets de chair mangent environ 4 sacs de 50kg en 45 jours. Si tu vends 1 poulet à 3000 F, tu gagnes bien si tu n'as pas gaspillé l'aliment.
-
-Un poulet vacciné = un poulet qui ne meurt pas. Ne saute jamais un vaccin.
-
-📅 Calendrier Chair :
-Jour 7 : Vaccin Newcastle - 1 goutte dans l'œil
-Jour 14 : Vaccin Gumboro - dans l'eau de boisson
-Jour 21 : Rappel Newcastle - 1 goutte dans l'œil
-
-📅 Calendrier Pondeuse : Même chose + à 2 mois, vaccin Variole.
-
-💉 Comment vacciner ? Le matin, enlève l'eau 1 heure avant. Mets le vaccin dans l'eau propre, sans javel. Laisse boire 1 heure, puis remets l'eau normale.
-
-😷 Signes de maladie : Poulet qui ne mange pas, qui dort, tête baissée, diarrhée verte ou blanche, toux. Isole-le tout de suite dans un carton à part, sinon il contamine tout le monde.
-
-🧹 Propreté : Nettoie les abreuvoirs chaque jour avec de l'eau et du savon. Désinfecte le poulailler avant chaque nouvelle bande avec de l'eau de javel ou du grésil.
-✅ Règle d'or : Mieux vaut payer 5000 F de vaccins que perdre 50 poulets à 3000 F chacun.
-<div class="card"><h2>📝 QUIZ - 10 Questions - Teste-toi !</h2><p>Réponds aux 10 questions. Si tu as 7/10 ou plus, tu as bien compris. Sinon, relis les chapitres.</p>
-
-<div class="q"><b>1. Combien de poulets pour commencer quand on débute ?</b><br><button onclick="rep(1,'a',this)">A) 500 poulets</button><button onclick="rep(1,'b',this)">B) 20 à 50 poulets ✅</button><button onclick="rep(1,'c',this)">C) 5 poulets</button></div>
-
-<div class="q"><b>2. Combien de m² pour 8 poulets ?</b><br><button onclick="rep(2,'a',this)">A) 1 m² ✅</button><button onclick="rep(2,'b',this)">B) 10 m²</button><button onclick="rep(2,'c',this)">C) 0,2 m²</button></div>
-
-<div class="q"><b>3. Quel vaccin on fait Jour 1 ?</b><br><button onclick="rep(3,'a',this)">A) Gumboro</button><button onclick="rep(3,'b',this)">B) Newcastle ✅</button><button onclick="rep(3,'c',this)">C) Aucun vaccin</button></div>
-
-<div class="q"><b>4. Combien de temps dure le vide sanitaire ?</b><br><button onclick="rep(4,'a',this)">A) 1 jour</button><button onclick="rep(4,'b',this)">B) 15 jours ✅</button><button onclick="rep(4,'c',this)">C) 2 mois</button></div>
-
-<div class="q"><b>5. Que faire si un poulet est malade ?</b><br><button onclick="rep(5,'a',this)">A) Le laisser avec les autres</button><button onclick="rep(5,'b',this)">B) L'isoler tout de suite ✅</button><button onclick="rep(5,'c',this)">C) Le vendre vite</button></div>
-
-<div class="q"><b>6. Combien de fois le poussin mange par jour ?</b><br><button onclick="rep(6,'a',this)">A) 1 fois</button><button onclick="rep(6,'b',this)">B) 3 fois ✅</button><button onclick="rep(6,'c',this)">C) 10 fois</button></div>
-
-<div class="q"><b>7. Quel est le meilleur moment pour vendre ?</b><br><button onclick="rep(7,'a',this)">A) N'importe quand</button><button onclick="rep(7,'b',this)">B) Avant Tabaski, Noël, Korité ✅</button><button onclick="rep(7,'c',this)">C) Quand il pleut</button></div>
-
-<div class="q"><b>8. Quelle feuille donne du calcium et des vitamines ?</b><br><button onclick="rep(8,'a',this)">A) Moringa ✅</button><button onclick="rep(8,'b',this)">B) Feuille de plastique</button><button onclick="rep(8,'c',this)">C) Aucune</button></div>
-
-<div class="q"><b>9. Que doit-on faire avant de changer d'aliment ?</b><br><button onclick="rep(9,'a',this)">A) Changer d'un coup</button><button onclick="rep(9,'b',this)">B) Mélanger ancien + nouveau pendant 3 jours ✅</button><button onclick="rep(9,'c',this)">C) Ne pas donner à manger 2 jours</button></div>
-
-<div class="q"><b>10. Faut-il vendre à crédit au début ?</b><br><button onclick="rep(10,'a',this)">A) Oui toujours</button><button onclick="rep(10,'b',this)">B) Non, tu vas perdre ton argent ✅</button><button onclick="rep(10,'c',this)">C) Oui si c'est la famille</button></div>
-
-<h2 id="score" style="text-align:center;color:#2e7d32">Ton score : 0 / 10</h2>
-<p id="msg" style="text-align:center;font-weight:bold"></p>
-<button onclick="location.reload()">🔄 Refaire le quiz</button>
-</div>
-
-<div class="card" style="text-align:center;background:#fff3e0;border:2px solid #ff9800"><h2>🔥 Tu veux aller plus loin ?</h2><p>Dans la payante : recette secrète, maladies BIO + VÉTO, incubation, financement.</p><a href="formation-payante.html">🔴 VOIR FORMATION PAYANTE →</a></div>
-<div class="card" style="text-align:center"><h2>📞 Suivi</h2><button onclick="window.open('https://wa.me/221765677043?text=Bonjour, je veux un suivi','_blank')">💬 SUIVI WHATSAPP - 76 567 70 43</button></div>
-<button onclick="location.href='index.html'">← Retour Accueil</button>
-</div>
-<script>
-var score=0; var fait={};
-var bonnes={1:'b',2:'a',3:'b',4:'b',5:'b',6:'b',7:'b',8:'a',9:'b',10:'b'};
-function rep(q,choix,btn){
-if(fait[q]) return; fait[q]=true;
-if(choix==bonnes[q]){score++; btn.style.background='#25D366'; btn.style.color='#fff';}
-else{btn.style.background='#ff5252'; btn.style.color='#fff';}
-document.getElementById('score').innerText='Ton score : '+score+' / 10';
-if(Object.keys(fait).length==10){
-if(score>=7){document.getElementById('msg').innerText='🎉 Bravo ! Tu as réussi ! Passe à la formation payante pour devenir pro.';}
-else{document.getElementById('msg').innerText='📚 Relis les chapitres et recommence, tu peux y arriver !';}
-}
-}
-</script></body></html>
+<button class="btn back" onclick="location.href='index.html'">← Retour Accueil</button>
+</div><script>function show(n){for(let i=1;i<=5;i++)document.getElementById('c'+i).classList.remove('active');document.getElementById('c'+n).classList.add('active');window.scrollTo(0,0)}</script></body></html>
