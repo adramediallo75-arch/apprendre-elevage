@@ -32,7 +32,6 @@
 function debloquer(){
 var c=document.getElementById('code').value.trim().toUpperCase();
 if(c=='DIALLO04'){
-localStorage.setItem('paye','oui');
 document.getElementById('cours').style.display='block';
 document.getElementById('bloc').style.display='none';
 }else{
@@ -40,5 +39,4 @@ document.getElementById('msg').innerText='Code faux. Clique sur J ai payé pour 
 window.open('https://wa.me/221765677043?text=Bonjour, j ai payé 1000F, je veux mon code','_blank');
 }
 }
-if(localStorage.getItem('paye')=='oui'){document.getElementById('cours').style.display='block';document.getElementById('bloc').style.display='none';}
-</script></body></html>
+</script>
