@@ -43,7 +43,18 @@ document.getElementById('bloc').style.display='none';
 document.getElementById('msg').innerText='✅ Cours débloqué ! Bonne formation 👏';
 }else{
 document.getElementById('msg').innerText='❌ Code faux. Je t envoie sur WhatsApp pour demander ton code.';
-window.open('https://wa.me/221765677043?text=Bonjour, j ai payé 1000F pour la formation payante, je veux mon code pour débloquer le cours','_blank');
+window.open('https://wa.me/221765677043?text=Bonjour, j ai payé 1000F pour la formation payante, je veux mon code pour débloquer le <div class="card" id="bloc">
+<h2>🔒 Cours Bloqué - 1.000F</h2>
+
+<button>PAYER 1.000F...</button>
+
+👉 ICI tu colles la case code 👈
+<input id="code" placeholder="Entre ton code ici" ...>
+<button>🔓 DÉBLOQUER LE COURS</button>
+<p id="msg"></p>
+
+<button>J'ai payé, demander mon code</button>
+</div>);
 }
 }
 </script></body></html>
