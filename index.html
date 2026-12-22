@@ -5,33 +5,70 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apprendre Élevage - Diallo</title>
 <style>
-body{font-family:Arial;margin:0;background:#f0f8f0;text-align:center;line-height:1.5}
-header{background:#2e7d32;color:#fff;padding:30px}
+body{font-family:Arial;margin:0;background:#f0f8f0;text-align:center}
+header{background:#2e7d32;color:#fff;padding:25px}
 .c{max-width:600px;margin:auto;padding:15px}
 .card{background:#fff;padding:20px;border-radius:15px;margin:15px 0}
-a{display:block;background:#25D366;color:#fff;padding:15px;border-radius:10px;text-decoration:none;margin:10px 0}
+a,button{display:block;background:#25D366;color:#fff;padding:15px;border-radius:10px;text-decoration:none;margin:10px 0;border:0;width:100%;font-size:16px;font-weight:bold}
 .payant{background:#FF9800}
-button{background:#25D366;color:#fff;border:0;padding:13px;border-radius:8px}
+.page{display:none;text-align:left;background:#fff;padding:20px;border-radius:15px;margin:15px 0}
+.retour{background:#666}
 </style>
 </head>
 <body>
-<header><h1>Apprendre Élevage</h1><p>Par Élevage Diallo - mboss, Sénégal</p></header>
+<header><h1>Apprendre Élevage</h1><p>Par Élevage Diallo - Dakar, Sénégal</p></header>
 <div class="c">
-<div class="card"><h2>🟢 Formation Gratuite</h2><p>Pour débuter - 5 Chapitres</p></div>
-<div class="card"><h2>🔴 Formation Payante</h2><p>Complète - 8 Chapitres</p></div>
-<div class="card" style="background:#e8f5e9;border:2px solid #25D366"><h2>📞 Contact</h2></div>
+
+<!-- ACCUEIL -->
+<div id="accueil">
+<div class="card"><h2>🟢 Formation Gratuite</h2><p>Pour débuter - 5 Chapitres</p><button onclick="show('gratuit')">OUVRIR GRATUIT</button></div>
+<div class="card"><h2>🔴 Formation Payante</h2><p>Complète - 8 Chapitres</p><button class="payant" onclick="show('payant')">OUVRIR PAYANT</button></div>
+<div class="card"><h2>📞 Contact</h2><button onclick="show('contact')">VOIR CONTACT</button></div>
+<div class="card"><h2>👀 Visiteurs</h2><p><span id="visiteurs">...</span> éleveurs ont visité</p></div>
 </div>
 
-<div style="text-align:center; padding:15px; font-size:16px; font-weight:bold">
-👀 <span id="visiteurs">...</span> éleveurs ont visité l'appli
+<!-- GRATUIT -->
+<div id="gratuit" class="page">
+<h2>🟢 Formation Gratuite</h2>
+<p><b>Chapitre 1 :</b> Choisir ses animaux</p>
+<p><b>Chapitre 2 :</b> Le logement des animaux</p>
+<p><b>Chapitre 3 :</b> L'alimentation</p>
+<p><b>Chapitre 4 :</b> La santé - vaccination</p>
+<p><b>Chapitre 5 :</b> Vendre au marché</p>
+<button class="retour" onclick="show('accueil')">⬅ RETOUR</button>
 </div>
 
+<!-- PAYANT -->
+<div id="payant" class="page">
+<h2>🔴 Formation Payante</h2>
+<p><b>Chapitre 1 à 5 :</b> Tout la formation gratuite</p>
+<p><b>Chapitre 6 :</b> Embouche bovine</p>
+<p><b>Chapitre 7 :</b> Aviculture - poulets</p>
+<p><b>Chapitre 8 :</b> Gérer son argent</p>
+<a class="payant" href="https://wa.me/221XXXXXXXXX?text=Je%20veux%20la%20formation%20payante">💰 PAYER SUR WHATSAPP</a>
+<button class="retour" onclick="show('accueil')">⬅ RETOUR</button>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="page">
+<h2>📞 Contact</h2>
+<p><b>Élevage Diallo</b><br>Dakar, Sénégal</p>
+<a href="https://wa.me/221XXXXXXXXX">📱 WhatsApp - Cliquez ici</a>
+<a href="https://www.facebook.com/100075330160796">📘 Facebook - Élevage Diallo</a>
+<button class="retour" onclick="show('accueil')">⬅ RETOUR</button>
+</div>
+
+</div>
 <script>
-fetch('https://api.countapi.xyz/hit/apprendre-elevage-visites/1')
-.then(r => r.json())
-.then(d => {
-document.getElementById('visiteurs').innerText = d.value;
-});
+function show(id){
+document.getElementById('accueil').style.display='none';
+document.getElementById('gratuit').style.display='none';
+document.getElementById('payant').style.display='none';
+document.getElementById('contact').style.display='none';
+document.getElementById(id).style.display='block';
+window.scrollTo(0,0);
+}
+fetch('https://api.countapi.xyz/hit/apprendre-elevage-visites/1').then(r=>r.json()).then(d=>{document.getElementById('visiteurs').innerText=d.value;}).catch(()=>{document.getElementById('visiteurs').innerText='100+';});
 </script>
 </body>
 </html>
