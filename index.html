@@ -19,4 +19,23 @@ button{background:#25D366;color:#fff;border:0;padding:13px;border-radius:8px;wid
 <div class="card"><h2>🔴 Formation Payante</h2><p>Complète - 8 Chapitres<br>Recette secrète, Maladies Bio + Véto, Incubation, Financement</p><a class="payant" href="formation-payante.html">VOIR FORMATION PAYANTE →</a></div>
 <div class="card" style="background:#e8f5e9;border:2px solid #25D366"><h2>📞<a href="communaute.html" style="display:block;background:#25D366;color:#fff;padding:15px;border-radius:10px;text-decoration:none;font-weight:bold;margin:10px 0;text-align:center">💬 DISCUSSION COMMUNAUTÉ - Parler avec les membres</a> Suivi & Assistance</h2><p>Tu as une question ? Ton poulet est malade ?</p><button onclick="window.open('https://wa.me/221765677043?text=Bonjour, je veux un suivi pour mon élevage','_blank')">💬 SUIVI WHATSAPP - 76 567 70 43</button><p>Disponible : 8h - 22h / 7j sur 7</p></div>
 </div>
+<div style="text-align:center; padding:15px; font-size:16px; font-weight:bold;">
+  👀 <span id="visiteurs">...</span> éleveurs ont visité l'appli
+</div>
+
+<script>
+fetch('https://api.countapi.xyz/hit/apprendre-elevage-visites/1')
+.then(r => r.json())
+.then(d => {
+  document.getElementById('visiteurs').innerText = d.value;
+});
+</script>
+<div style="text-align:center; background:#25D366; color:white; padding:15px; border-radius:15px; margin:15px;">
+  <h3 style="margin:0;">📻 Radio Apprendre l'Élevage</h3>
+  <p style="margin:5px;">Écoute en direct pendant que tu lis</p>
+  <audio controls style="width:90%; margin-top:10px;">
+    <source src="MET_TON_LIEN_RADIO_ICI" type="audio/mpeg">
+  </audio>
+</div>
 </body></html>
+v
