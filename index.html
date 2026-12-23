@@ -1,29 +1,35 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apprendre Élevage - Diallo</title>
-<style>
-body{font-family:Arial;margin:0;background:#f0f8f0;text-align:center;line-height:1.6}
-header{background:#2e7d32;color:#fff;padding:30px}
-.c{max-width:600px;margin:auto;padding:15px}
-.card{background:#fff;padding:20px;border-radius:15px;margin:15px 0}
-a{display:block;background:#25D366;color:#fff;padding:15px;border-radius:10px;text-decoration:none;font-weight:bold;margin:10px 0}
-.payant{background:#FF9800}
-button{background:#25D366;color:#fff;border:0;padding:13px;border-radius:8px;width:100%;font-weight:bold}
-</style>
-</head>
-<body>
-<header><h1>Apprendre Élevage</h1><p>Par Élevage Diallo - Dakar, Sénégal</p><p>Apprends l'élevage et gagne de l'argent</p></header>
-<div class="c">
-<div class="card"><h2>🟢 Formation Gratuite</h2><p>Pour débuter - 5 Chapitres<br>Choisir, Poulailler, Alimentation, Santé, Vente</p><a href="formation-gratuite.html">COMMENCER GRATUIT -></a></div>
-<div class="card"><h2>🔴 Formation Payante</h2><p>Complète - 8 Chapitres<br>Recette secrète, Maladies Bio + Véto, Incubation, Financement</p><a class="payant" href="formation-payante.html">VOIR FORMATION PAYANTE -></a></div>
-<div class="card" style="background:#e8f5e9;border:2px solid #25D366"><h2>📞 Suivi & Assistance</h2><p>Tu as une question ? Ton poulet est malade ?</p><a href="communaute.html" style="display:block;background:#25D366;color:#fff;padding:15px;border-radius:10px;text-decoration:none;font-weight:bold;margin:10px 0">💬 DISCUSSION COMMUNAUTÉ - Parler avec les membres</a><p>Suivi avec moi :</p><button onclick="window.open('https://wa.me/221765677043?text=Bonjour, je veux un suivi pour mon élevage','_blank')">💬 SUIVI WHATSAPP - 76 567 70 43</button><p>Disponible : 8h - 22h / 7j sur 7</p></div>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apprendre Élevage</title>
+<style>body{font-family:Arial;background:#FFF8E1;margin:0;padding:15px}h1{color:#2E7D32;text-align:center}.box{background:#fff;padding:15px;border-radius:12px;margin:15px 0}.btn{display:block;text-align:center;padding:15px;border-radius:10px;font-weight:bold;text-decoration:none;margin:15px 0;background:#25D366;color:#fff}.back{background:#ddd;color:#000}.page{display:none}.page.active{display:block}</style>
+</head><body>
+
+<div id="accueil" class="page active">
+<h1>🐔 APPRENDRE ÉLEVAGE</h1>
+<p style="text-align:center">Apprends à élever des poulets et à gagner, même sans beaucoup d'argent.</p>
+<div class="box" style="text-align:center"><b>🎁 5 CHAPITRES GRATUITS</b></div>
+<a class="btn" href="#" onclick="show('c1')">CHAPITRE 1 - Commencer</a>
+<a class="btn" href="#" onclick="show('c2')">CHAPITRE 2 - Le Poulailler</a>
+<a class="btn" href="#" onclick="show('c3')">CHAPITRE 3 - L'Alimentation</a>
+<a class="btn" href="#" onclick="show('c4')">CHAPITRE 4 - La Santé</a>
+<a class="btn" href="#" onclick="show('c5')">CHAPITRE 5 - Vendre et Gagner</a>
+<a class="btn" style="background:#FFD700;color:#000" href="#" onclick="show('payante')">⭐ FORMATION COMPLÈTE - 1.000F</a>
 </div>
-<div style="text-align:center; padding:15px; font-size:16px; font-weight:bold;">👀 <span id="visiteurs">...</span> éleveurs ont visité l'appli</div>
-<script>
-fetch('https://api.countapi.xyz/hit/apprendre-elevage-visites/1').then(r=>r.json()).then(d=>{document.getElementById('visiteurs').innerText=d.value;});
-</script>
-</body>
-</html>
+
+<div id="c1" class="page"><h1>🐔 CHAPITRE 1 - COMMENCER</h1><div class="box"><h2>Choisis tes poulets</h2><p>Commence petit : 10 à 20 poussins. Choisis des poussins en bonne santé, vifs, qui mangent bien.</p></div><button class="btn back" onclick="show('accueil')">⬅ RETOUR</button><a class="btn" href="#" onclick="show('c2')">CHAPITRE SUIVANT ➡</a></div>
+
+<div id="c2" class="page"><h1>🏠 CHAPITRE 2 - LE POULAILLER</h1><div class="box"><h2>Un endroit sec et propre</h2><p>Tes poulets doivent être à l'abri de la pluie, du vent. Sol sec, paille au sol. Nettoie 1 fois par semaine.</p></div><button class="btn back" onclick="show('c1')">⬅ RETOUR</button><a class="btn" href="#" onclick="show('c3')">CHAPITRE SUIVANT ➡</a></div>
+
+<div id="c3" class="page"><h1>🌽 CHAPITRE 3 - L'ALIMENTATION</h1><div class="box"><h2>Ils doivent manger et boire</h2><p>Donne de l'eau propre TOUS LES JOURS. Aliment matin et soir. Ne donne pas d'aliment pourri.</p></div><button class="btn back" onclick="show('c2')">⬅ RETOUR</button><a class="btn" href="#" onclick="show('c4')">CHAPITRE SUIVANT ➡</a></div>
+
+<div id="c4" class="page"><h1>💊 CHAPITRE 4 - LA SANTÉ</h1><div class="box"><h2>Surveille tes poulets</h2><p>Regarde tes poulets chaque matin. Si un poulet est seul, ne mange pas : isole-le tout de suite. Vaccine tes poulets.</p></div><button class="btn back" onclick="show('c3')">⬅ RETOUR</button><a class="btn" href="#" onclick="show('c5')">CHAPITRE SUIVANT ➡</a></div>
+
+<div id="c5" class="page"><h1>💰 CHAPITRE 5 - VENDRE ET GAGNER</h1><div class="box"><h2>Ne vends pas à perte</h2><p>Calcule tout : poussins + aliment + vaccins. Divise par le nombre de poulets. C'est ton prix de revient. Tu dois vendre PLUS CHER.</p></div>
+<div style="background:#FF0000;color:#fff;padding:20px;border-radius:15px;margin:20px 0;text-align:center"><h2>🔴 TU AS FINI LE DÉBUT.<br>MAINTENANT, IL FAUT GAGNER.</h2><p>Les 5 chapitres gratuits t'ont appris à commencer.<br>La formation payante à <b>1.000F</b> t'apprend à gagner :</p><p style="text-align:left;background:#fff;color:#000;padding:15px;border-radius:10px">✅ La recette exacte d'aliment pour dépenser moins<br>✅ Comment soigner les maladies sans perdre tes poulets<br>✅ Comment faire l'incubation toi-même<br>✅ Comment calculer ton bénéfice<br>✅ Comment faire un dossier pour avoir un financement DER / PAMECAS<br>✅ + 7 PDF à télécharger</p><a href="#" onclick="show('payante')" style="display:block;background:#FFD700;color:#000;padding:15px;border-radius:10px;font-weight:bold;font-size:18px;text-decoration:none;margin-top:10px">👉 VOIR FORMATION PAYANTE - 1.000F</a><p style="font-size:12px;margin-top:10px">Paiement Wave : 76 567 70 43<br>Orange Money : 77 021 12 94</p></div>
+<button class="btn back" onclick="show('c4')">⬅ RETOUR</button></div>
+
+<div id="payante" class="page"><h1>⭐ FORMATION COMPLÈTE - 1.000F</h1><div class="box">✅ Recette exacte d'aliment<br>✅ Soigner les maladies<br>✅ Incubation toi-même<br>✅ Calculer ton bénéfice<br>✅ Dossier DER / PAMECAS<br>✅ + 7 PDF à télécharger</div><p style="text-align:center"><b>Comment payer ?</b><br>Sénégal : Wave 76 567 70 43<br>Orange Money : 77 021 12 94<br>Mali, Burkina, Cameroun : Orange Money<br>Bénin : Écris-moi sur WhatsApp</p><a class="btn" href="https://wa.me/221765677043?text=Bonjour%20je%20veux%20payer%20la%20formation%201000F">📲 J'AI PAYÉ, ENVOYER CAPTURE SUR WHATSAPP</a><button class="btn back" onclick="show('accueil')">⬅ RETOUR</button></div>
+
+<script>function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}</script>
+</body></html>
