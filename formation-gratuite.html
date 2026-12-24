@@ -18,7 +18,7 @@
 <div id="c5" class="card"><h2>💉 Chapitre 5 - Vacciner</h2><p><b>📅 Chair :</b><br>Jour 7 : Newcastle - 1 goutte dans l'œil<br>Jour 14 : Gumboro - dans l'eau<br>Jour 21 : Rappel Newcastle</p><p><b>💉 Comment :</b> Enlève l'eau 1h avant. Mets vaccin dans eau propre, sans javel. Laisse boire 1h.</p><p><b>😷 Maladie :</b> Ne mange pas, dort, tête baissée, diarrhée verte/blanche, toux. Isole-le tout de suite.</p><p><b>🧹 Propreté :</b> Nettoie abreuvoirs chaque jour. Désinfecte avant chaque nouvelle bande.</p><p><b>✅ Règle d'or :</b> Mieux vaut 5000 F de vaccins que perdre 50 poulets à 3000 F.</p>
 <div class="quiz"><h3>📝 Quiz 5</h3><p>1. Newcastle Jour ?<br><label><input type="radio" name="q13" id="b13"> Jour 7</label><br><label><input type="radio" name="q13"> Jour 60</label></p><p>2. Poulet malade ?<br><label><input type="radio" name="q14"> Laisser avec autres</label><br><label><input type="radio" name="q14" id="b14"> Isoler tout de suite</label></p><p>3. Abreuvoirs ?<br><label><input type="radio" name="q15" id="b15"> Chaque jour</label><br><label><input type="radio" name="q15"> Jamais</label></p><button class="btn" onclick="if(b13.checked&&b14.checked&&b15.checked)alert('🎉 Bravo ! Tu as terminé la formation gratuite !');else alert('Essaie encore 💪')">Vérifier</button></div><button class="btn" onclick="show(1)">↺ Recommencer</button></div>
 <!-- BOITE VENTE APRES CHAPITRE 5 GRATUIT -->
-<div style="background:#FF0000;color:#fff;padding:20px;border-radius:15px;margin:20px 0;text-align:center">
+<div id="vente" style="display:none;background:#FF0000;color:#fff;padding:20px;border-radius:15px;margin:20px 0;text-align:center">
 <h2 style="margin:0">🔴 TU AS FINI LE DÉBUT.<br>MAINTENANT, IL FAUT GAGNER.</h2>
 <p>Les 5 chapitres gratuits t'ont appris à commencer.<br>
 La formation payante à <b>1.000F</b> t'apprend à gagner :</p>
@@ -35,4 +35,4 @@ La formation payante à <b>1.000F</b> t'apprend à gagner :</p>
 </div>
 <p style="background:#FFF3CD;padding:12px;border-radius:8px">👉 Tu veux savoir quoi faire quand tes poulets sont DÉJÀ malades ? Traitement BIO + VÉTO, c'est dans la <a href="formation-payante.html"><b>Formation Payante - 1.000F</b></a></p>
 <button class="btn back" onclick="location.href='index.html'">← Retour Accueil</button>
-</div><script>function show(n){for(let i=1;i<=5;i++)document.getElementById('c'+i).classList.remove('active');document.getElementById('c'+n).classList.add('active');window.scrollTo(0,0)}</script></body></html>
+</div><script>function show(n){for(let i=1;i<=5;i++)document.getElementById('c'+i).classList.remove('active');document.getElementById('c'+n).classList.add('active');document.getElementById('vente').style.display=n==5?'block':'none';window.scrollTo(0,0)}show(1);</script>
